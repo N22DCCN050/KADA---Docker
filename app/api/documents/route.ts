@@ -3,7 +3,7 @@ import { prisma } from '@/lib/prisma';
 import { redis } from '@/lib/redis';
 import { s3Client, bucketName, ensureBucketExists } from '@/lib/minio';
 import { PutObjectCommand } from '@aws-sdk/client-s3';
-import { v4 as uuidv4 } from 'crypto';
+import { randomUUID } from 'crypto';
 
 const getDocCacheKey = (userId: string) => `documents:user:${userId}`;
 
@@ -82,7 +82,7 @@ export async function POST(request: Request) {
 
     const buffer = Buffer.from(await file.arrayBuffer());
     const fileExtension = file.name.includes('.') ? file.name.split('.').pop() : '';
-    const storageKey = `${userId}/${uuid()}-${file.name}`;
+    const storageKey = `${userId}/${randomUUID()}-${file.name}`;
 
     // Upload to MinIO S3
     await s3Client.send(
