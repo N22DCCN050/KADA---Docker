@@ -19,7 +19,7 @@ export default function SwaggerDocsPage() {
     script.onload = () => {
       if (window && (window as any).SwaggerUIBundle && containerRef.current) {
         (window as any).SwaggerUIBundle({
-          url: '/api/docs/spec',
+          url: '/api/docs',
           domNode: containerRef.current,
           deepLinking: true,
           presets: [
@@ -48,7 +48,7 @@ export default function SwaggerDocsPage() {
           <p className="text-slate-400 text-sm">Interactive OpenAPI 3.0 specification & testing sandbox for KADA System.</p>
         </div>
         <a
-          href="/api/docs/spec"
+          href="/api/docs"
           target="_blank"
           className="px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-600 font-medium text-white text-xs transition-all shadow-md shadow-sky-500/20"
         >
