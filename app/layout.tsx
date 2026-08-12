@@ -34,6 +34,10 @@ export default function RootLayout({
               <Link href="/documents" className="text-slate-300 hover:text-white transition-colors">
                 Documents
               </Link>
+              <Link href="/api-docs" className="text-emerald-400 hover:text-emerald-300 font-semibold transition-colors flex items-center gap-1.5">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                Swagger Docs
+              </Link>
             </nav>
           </div>
         </header>
