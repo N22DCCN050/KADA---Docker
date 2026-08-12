@@ -42,22 +42,22 @@ export default function SwaggerDocsPage() {
 
   return (
     <div className="space-y-4">
-      <div className="glass-panel p-6 flex items-center justify-between">
+      <div className="glass-panel p-6 flex items-center justify-between bg-white border border-slate-200 rounded-2xl shadow-sm">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight">Swagger API Documentation</h1>
-          <p className="text-slate-400 text-sm">Interactive OpenAPI 3.0 specification & testing sandbox for KADA System.</p>
+          <h1 className="text-2xl font-bold tracking-tight text-slate-900">Swagger API Documentation</h1>
+          <p className="text-slate-500 text-sm">Interactive OpenAPI 3.0 specification & testing sandbox for KADA System.</p>
         </div>
         <a
           href="/api/docs"
           target="_blank"
-          className="px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-600 font-medium text-white text-xs transition-all shadow-md shadow-sky-500/20"
+          className="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 font-medium text-white text-xs transition-all shadow-md shadow-sky-500/20"
         >
           View Raw JSON Spec
         </a>
       </div>
 
-      <div className="bg-slate-900 rounded-xl p-4 border border-slate-800 shadow-xl overflow-hidden min-h-[600px]">
-        <div ref={containerRef} className="swagger-dark-theme" />
+      <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm overflow-hidden min-h-[600px]">
+        <div ref={containerRef} />
       </div>
     </div>
   );
