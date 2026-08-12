@@ -5,6 +5,8 @@ import { s3Client, bucketName, ensureBucketExists } from '@/lib/minio';
 import { PutObjectCommand } from '@aws-sdk/client-s3';
 import { randomUUID } from 'crypto';
 
+export const dynamic = 'force-dynamic';
+
 const getDocCacheKey = (userId: string) => `documents:user:${userId}`;
 
 export async function GET(request: Request) {

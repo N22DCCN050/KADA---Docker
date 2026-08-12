@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { redis } from '@/lib/redis';
 
+export const dynamic = 'force-dynamic';
+
 const USER_CACHE_KEY = 'users:all';
 const CACHE_TTL = 60; // 60 seconds
 
