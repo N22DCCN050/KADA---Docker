@@ -29,7 +29,7 @@ export async function GET(
 
     const bytes = await s3Response.Body.transformToByteArray();
 
-    return new NextResponse(bytes, {
+    return new NextResponse(Buffer.from(bytes), {
       headers: {
         'Content-Type': document.mimeType || 'application/octet-stream',
         'Content-Disposition': `attachment; filename="${encodeURIComponent(document.originalFilename)}"`,
